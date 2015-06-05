@@ -1,0 +1,4 @@
+- [vue-schema](https://github.com/BigBlueHat/vue-schema)
+- [angular-schema-form](https://github.com/Textalk/angular-schema-form)
+- [json-editor](https://github.com/jdorn/json-editor) (vanilla JS)
+- [jsonform](https://github.com/joshfire/jsonform) ([forks](https://github.com/joshfire/jsonform/issues/115)) (jQuery + Underscore.js)
